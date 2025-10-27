@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinels - Agenda</title>
+    
+    <link href='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.css' rel='stylesheet' />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sentinels</h1>
+        <p>Gérez vos missions et sauvez le monde !</p>
+    </header>
+
+    <main>
+        <section id="mission-form-section">
+            <h2>Nouvelle Mission</h2>
+            <form id="mission-form">
+                <div>
+                    <label for="mission-title">Titre :</label>
+                    <input type="text" id="mission-title" required>
+                </div>
+                <div>
+                    <label for="mission-date">Date :</label>
+                    <input type="date" id="mission-date" required>
+                </div>
+                <div>
+                    <label for="menace-level">Niveau de Menace :</label>
+                    <select id="menace-level" required>
+                        <option value="1">1 - Menace locale</option>
+                        <option value="2">2 - Danger pour un quartier</option>
+                        <option value="3">3 - Danger pour une petite zone</option>
+                        <option value="4">4 - Danger pour un petit village</option>
+                        <option value="5">5 - Menace pour une petite ville</option>
+                        <option value="6">6 - Menace pour une ville entière</option>
+                        <option value="7">7 - Danger régional</option>
+                        <option value="8">8 - Menace de destruction massive</option>
+                        <option value="9">9 - Menace pour l'humanité</option>
+                        <option value="10">10 - Menace planétaire</option>
+                        <option value="11">11 - Menace universelle</option>
+                        <option value="12">12 - Menace apocalyptique</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="mission-description">Description :</label>
+                    <textarea id="mission-description" rows="4" required></textarea>
+                </div>
+                <div>
+                    <label for="mission-status">Statut :</label>
+                    <select id="mission-status" required>
+                        <option value="en cours">En cours</option>
+                        <option value="achevée">Achevée</option>
+                    </select>
+                </div>
+                <button type="submit">Sauvegarder la mission</button>
+            </form>
+        </section>
+
+        <section id="agenda-section">
+            <h2>Mon Agenda de Missions</h2>
+            <div id="calendar"></div>
+        </section>
+    </main>
+
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js'></script>
+    <script src="app.js"></script>
+</body>
+</html>
